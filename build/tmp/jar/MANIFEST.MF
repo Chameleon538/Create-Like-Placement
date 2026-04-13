@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Specification-Title: create_like_placement
+Specification-Vendor: Chameleon538
+Specification-Version: 1
+Implementation-Title: create-like-placement
+Implementation-Version: 0.1.0
+Implementation-Vendor: Chameleon538
+Implementation-Timestamp: 2026-04-11T09:04:54-0700
+
